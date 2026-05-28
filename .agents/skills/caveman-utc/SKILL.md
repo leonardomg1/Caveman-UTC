@@ -1,6 +1,7 @@
 ---
 name: caveman-utc
 title: Caveman-UTC
+author: Leonardo Martins (https://github.com/leonardomg1)
 description: 用此 skill 乘文言以極簡化文本為符號邏輯，句句相對，意存形縮。
 version: 1.0.0
 language: zh-CN
@@ -11,6 +12,7 @@ tags:
   - notacao
   - caveman
 metadata:
+    author: Leonardo Martins (https://github.com/leonardomg1)
     tags: [compactacao, wenyan, logica, notacao, caveman]
     related_skills: [csr-symbolic-relational-compression, caveman]
 ---

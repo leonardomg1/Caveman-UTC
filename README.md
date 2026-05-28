@@ -79,8 +79,13 @@ Instruct your agent with the following rule in your `AGENTS.md`:
 F02. 撰 → caveman-utc :: (文 ≠ 人讀 ∨ 文 ∈ {skill, m2m, graph}) ⇒ 撰 ≡ caveman-utc。
 ```
 
+## 🤝 Courtesy & Credits
+
+This project and compression dialect are courtesy of **Leonardo Martins** ([leonardomg1](https://github.com/leonardomg1)).
+
 ---
 
 ## 📄 License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+
